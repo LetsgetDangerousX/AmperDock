@@ -87,6 +87,14 @@
       "hand": "cursors/candy/hand.cur",
       "preview_arrow": "previews/cursor-candy-arrow.png",
       "preview_hand": "previews/cursor-candy-hand.png"
+    },
+    {
+      "id": "candycane",
+      "name": "Candy cane",
+      "arrow": "cursors/candycane/arrow.cur",
+      "hand": "cursors/candycane/hand.cur",
+      "preview_arrow": "previews/cursor-candycane-arrow.png",
+      "preview_hand": "previews/cursor-candycane-hand.png"
     }
   ],
   "folder_icons": [
@@ -215,6 +223,12 @@
       "name": "3D night sky",
       "icon": "folders/3d-night.ico",
       "preview": "previews/folder-3d-night.png"
+    },
+    {
+      "id": "gift",
+      "name": "Christmas present",
+      "icon": "folders/gift.ico",
+      "preview": "previews/folder-gift.png"
     }
   ],
   "trails": [
@@ -750,6 +764,18 @@
       "folder_icon": "candy",
       "wallpaper": "wallpapers/sweet-shop.png",
       "preview": "previews/pack-sweet-shop.png"
+    },
+    {
+      "id": "mochis-christmas",
+      "name": "Mochi's Christmas",
+      "mood": "Christmas",
+      "blurb": "A snowy night, a cozy cottage, a big tree with lights, and Santa Mochi with her snow cat friend.",
+      "dock_theme": "mochis-christmas",
+      "cursor_set": "candycane",
+      "trail": "snow",
+      "folder_icon": "gift",
+      "wallpaper": "wallpapers/mochis-christmas.png",
+      "preview": "previews/pack-mochis-christmas.png"
     }
   ],
   "icon_library": [
@@ -906,6 +932,48 @@
       "style": "Planet Pals",
       "icon": "icons/pal-nap-moon.ico",
       "preview": "previews/icon-pal-nap-moon.png"
+    },
+    {
+      "id": "xmas-santa-mochi",
+      "name": "Santa Mochi",
+      "style": "Christmas",
+      "icon": "icons/xmas-santa-mochi.ico",
+      "preview": "previews/icon-xmas-santa-mochi.png"
+    },
+    {
+      "id": "xmas-gift-mochi",
+      "name": "Gift-box Mochi",
+      "style": "Christmas",
+      "icon": "icons/xmas-gift-mochi.ico",
+      "preview": "previews/icon-xmas-gift-mochi.png"
+    },
+    {
+      "id": "xmas-ornament",
+      "name": "Ornament",
+      "style": "Christmas",
+      "icon": "icons/xmas-ornament.ico",
+      "preview": "previews/icon-xmas-ornament.png"
+    },
+    {
+      "id": "xmas-gingerbread",
+      "name": "Gingerbread cookie",
+      "style": "Christmas",
+      "icon": "icons/xmas-gingerbread.ico",
+      "preview": "previews/icon-xmas-gingerbread.png"
+    },
+    {
+      "id": "xmas-candy-cane",
+      "name": "Candy cane",
+      "style": "Christmas",
+      "icon": "icons/xmas-candy-cane.ico",
+      "preview": "previews/icon-xmas-candy-cane.png"
+    },
+    {
+      "id": "xmas-snow-cat",
+      "name": "Snow cat",
+      "style": "Christmas",
+      "icon": "icons/xmas-snow-cat.ico",
+      "preview": "previews/icon-xmas-snow-cat.png"
     },
     {
       "id": "candy-swirl",

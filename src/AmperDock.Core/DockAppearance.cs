@@ -27,7 +27,7 @@ public static class DockIndicators
 {
     public const string Paw = "paw", Dot = "dot";
     public static readonly string[] Drawn = [Paw, Dot];
-    public static readonly string[] Pictures = ["mushroom", "star", "leaf", "pumpkin", "petal", "heart", "planet", "moon", "twinkle"];
+    public static readonly string[] Pictures = ["mushroom", "star", "leaf", "pumpkin", "petal", "heart", "planet", "moon", "twinkle", "ornament"];
     public static bool IsKnown(string? id) => id is not null && (Drawn.Contains(id) || Pictures.Contains(id));
 
     public const string Small = "small", Medium = "medium", Large = "large";

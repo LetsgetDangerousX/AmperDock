@@ -8,7 +8,8 @@
     "heart": "indicators/heart.png",
     "planet": "indicators/planet.png",
     "moon": "indicators/moon.png",
-    "twinkle": "indicators/twinkle.png"
+    "twinkle": "indicators/twinkle.png",
+    "ornament": "indicators/ornament.png"
   },
   "themes": [
     {
@@ -753,6 +754,66 @@
         "cap_end": 512.7,
         "sprite": "skins/candy-dock.png"
       }
+    },
+    {
+      "id": "mochis-christmas",
+      "name": "Mochi's Christmas",
+      "season": "Christmas",
+      "blurb": "Cranberry red with a snow cap, presents, and Mochi peeking over in a Santa hat.",
+      "preview": "previews/mochis-christmas.png",
+      "look": {
+        "style": "gradient",
+        "color": "#C23A4B",
+        "color2": "#E05A66",
+        "gradient_angle": 90,
+        "opacity": 95,
+        "outline": true,
+        "outline_color": "#8E1F33",
+        "outline_width": 1.5,
+        "roundness": 0.5,
+        "indicator": "ornament",
+        "theme": "mochis-christmas",
+        "decorations": true,
+        "shape": "rounded"
+      },
+      "ears": false,
+      "snow": true,
+      "decor": [
+        {
+          "sprite": "decor/santa-mochi.png",
+          "from": "end",
+          "offset": 0.85,
+          "edge": "top",
+          "dy": 0.0,
+          "anchor": [
+            0.5,
+            0.9
+          ],
+          "size": 0.95,
+          "behind": false,
+          "upright": true,
+          "mirror": false
+        },
+        {
+          "sprite": "decor/gifts.png",
+          "from": "start",
+          "offset": 0.65,
+          "edge": "top",
+          "dy": 0.0,
+          "anchor": [
+            0.5,
+            0.94
+          ],
+          "size": 0.78,
+          "behind": false,
+          "upright": true,
+          "mirror": false
+        }
+      ],
+      "attach": [],
+      "room_start": 0,
+      "room_end": 0,
+      "skin": null
     }
   ]
 }

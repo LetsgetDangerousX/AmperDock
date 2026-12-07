@@ -376,7 +376,7 @@ public partial class AppearancePage : UserControl
         {
             ["paw"] = "Paw", ["dot"] = "Dot", ["mushroom"] = "Mushroom", ["star"] = "Star",
             ["leaf"] = "Leaf", ["pumpkin"] = "Pumpkin", ["petal"] = "Petal", ["heart"] = "Heart",
-            ["planet"] = "Planet", ["moon"] = "Moon", ["twinkle"] = "Twinkle",
+            ["planet"] = "Planet", ["moon"] = "Moon", ["twinkle"] = "Twinkle", ["ornament"] = "Ornament",
         };
         foreach (var (id, name) in names)
         {

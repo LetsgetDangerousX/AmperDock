@@ -44,6 +44,14 @@ public partial class LookPacksPage : UserControl
 
     // ---------------------------------------------------------------- theme packs
 
+    /// <summary>Pick a pack by id (the Holiday page uses this), so its Apply button is ready.</summary>
+    public void SelectPack(string id)
+    {
+        if (_looks.Catalog.ThemePacks.FirstOrDefault(p => p.Id == id) is not { } pack) return;
+        _selectedPack = pack;
+        BuildPacks();
+    }
+
     private void BuildPacks()
     {
         PackCards.Children.Clear();
