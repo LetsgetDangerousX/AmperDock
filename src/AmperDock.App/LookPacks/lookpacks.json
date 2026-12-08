@@ -685,7 +685,7 @@
       "id": "cozy-leaves",
       "name": "Cozy Leaves",
       "mood": "Autumn",
-      "blurb": "Falling maple leaves and two cats on the garden fence.",
+      "blurb": "Falling maple leaves and Mochi on the garden fence.",
       "dock_theme": "autumn-leaf",
       "cursor_set": "acorn",
       "trail": "leaves",
@@ -697,7 +697,7 @@
       "id": "boo-patch",
       "name": "Boo Patch",
       "mood": "Halloween",
-      "blurb": "A sweet ghost with a lantern and a pumpkin with cat ears.",
+      "blurb": "A sweet ghost with a lantern and a smiling pumpkin.",
       "dock_theme": "boo",
       "cursor_set": "ghost",
       "trail": "ghosts",
@@ -769,7 +769,7 @@
       "id": "mochis-christmas",
       "name": "Mochi's Christmas",
       "mood": "Christmas",
-      "blurb": "A snowy night, a cozy cottage, a big tree with lights, and Santa Mochi with her snow cat friend.",
+      "blurb": "A snowy candy village with gingerbread houses, and Mochi and Bella in their Santa hats.",
       "dock_theme": "mochis-christmas",
       "cursor_set": "candycane",
       "trail": "snow",
@@ -941,25 +941,11 @@
       "preview": "previews/icon-xmas-santa-mochi.png"
     },
     {
-      "id": "xmas-gift-mochi",
-      "name": "Gift-box Mochi",
+      "id": "xmas-santa-bella",
+      "name": "Santa Bella",
       "style": "Christmas",
-      "icon": "icons/xmas-gift-mochi.ico",
-      "preview": "previews/icon-xmas-gift-mochi.png"
-    },
-    {
-      "id": "xmas-ornament",
-      "name": "Ornament",
-      "style": "Christmas",
-      "icon": "icons/xmas-ornament.ico",
-      "preview": "previews/icon-xmas-ornament.png"
-    },
-    {
-      "id": "xmas-gingerbread",
-      "name": "Gingerbread cookie",
-      "style": "Christmas",
-      "icon": "icons/xmas-gingerbread.ico",
-      "preview": "previews/icon-xmas-gingerbread.png"
+      "icon": "icons/xmas-santa-bella.ico",
+      "preview": "previews/icon-xmas-santa-bella.png"
     },
     {
       "id": "xmas-candy-cane",
@@ -969,11 +955,46 @@
       "preview": "previews/icon-xmas-candy-cane.png"
     },
     {
-      "id": "xmas-snow-cat",
-      "name": "Snow cat",
+      "id": "xmas-peppermint",
+      "name": "Peppermint",
       "style": "Christmas",
-      "icon": "icons/xmas-snow-cat.ico",
-      "preview": "previews/icon-xmas-snow-cat.png"
+      "icon": "icons/xmas-peppermint.ico",
+      "preview": "previews/icon-xmas-peppermint.png"
+    },
+    {
+      "id": "xmas-gingerbread",
+      "name": "Gingerbread cookie",
+      "style": "Christmas",
+      "icon": "icons/xmas-gingerbread.ico",
+      "preview": "previews/icon-xmas-gingerbread.png"
+    },
+    {
+      "id": "xmas-gift-red",
+      "name": "Red present",
+      "style": "Christmas",
+      "icon": "icons/xmas-gift-red.ico",
+      "preview": "previews/icon-xmas-gift-red.png"
+    },
+    {
+      "id": "xmas-gift-mint",
+      "name": "Mint present",
+      "style": "Christmas",
+      "icon": "icons/xmas-gift-mint.ico",
+      "preview": "previews/icon-xmas-gift-mint.png"
+    },
+    {
+      "id": "xmas-ornament",
+      "name": "Ornament",
+      "style": "Christmas",
+      "icon": "icons/xmas-ornament.ico",
+      "preview": "previews/icon-xmas-ornament.png"
+    },
+    {
+      "id": "xmas-stocking",
+      "name": "Stocking",
+      "style": "Christmas",
+      "icon": "icons/xmas-stocking.ico",
+      "preview": "previews/icon-xmas-stocking.png"
     },
     {
       "id": "candy-swirl",
@@ -1217,11 +1238,6 @@
       "wallpaper": "wallpapers/slideshow/twilight-cats.png"
     },
     {
-      "id": "fox-meadow",
-      "name": "Fox Meadow",
-      "wallpaper": "wallpapers/slideshow/fox-meadow.png"
-    },
-    {
       "id": "tea-time",
       "name": "Tea Time",
       "wallpaper": "wallpapers/slideshow/tea-time.png"
@@ -1315,6 +1331,16 @@
       "id": "trick-treat",
       "name": "Trick or Treat",
       "wallpaper": "wallpapers/slideshow/trick-treat.png"
+    },
+    {
+      "id": "christmas-tree-room",
+      "name": "Christmas Tree Room",
+      "wallpaper": "wallpapers/slideshow/christmas-tree-room.png"
+    },
+    {
+      "id": "christmas-sweets",
+      "name": "Christmas Sweets",
+      "wallpaper": "wallpapers/slideshow/christmas-sweets.png"
     }
   ]
 }
