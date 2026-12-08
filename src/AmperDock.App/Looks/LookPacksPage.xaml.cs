@@ -26,7 +26,13 @@ public partial class LookPacksPage : UserControl
         _selectedPack = looks.Catalog.ThemePacks.FirstOrDefault(p => p.Id == looks.AppliedPack?.PackId) ?? looks.Catalog.ThemePacks.FirstOrDefault();
         Rebuild();
         // listen only while on screen, so a closed window doesn't keep rebuilding
-        Loaded += (_, _) => { looks.Changed -= OnChanged; looks.Changed += OnChanged; Rebuild(); };
+        Loaded += (_, _) =>
+        {
+            looks.Changed -= OnChanged; looks.Changed += OnChanged;
+            if (_pendingPack is { } id) { _pendingPack = null; SelectPack(id); }
+            Rebuild();
+            BringSelectedPackIntoView();
+        };
         Unloaded += (_, _) => looks.Changed -= OnChanged;
     }
 
@@ -49,7 +55,19 @@ public partial class LookPacksPage : UserControl
     {
         if (_looks.Catalog.ThemePacks.FirstOrDefault(p => p.Id == id) is not { } pack) return;
         _selectedPack = pack;
+        if (!IsLoaded) _pendingPack = id;   // picked again once the page is on screen, in case anything reset it
         BuildPacks();
+        BringSelectedPackIntoView();
+    }
+
+    private string? _pendingPack;
+
+    private void BringSelectedPackIntoView()
+    {
+        if (_selectedPack is null) return;
+        var i = _looks.Catalog.ThemePacks.IndexOf(_selectedPack);
+        if (i >= 0 && i < PackCards.Children.Count && PackCards.Children[i] is FrameworkElement card)
+            Dispatcher.BeginInvoke(() => card.BringIntoView(), System.Windows.Threading.DispatcherPriority.Loaded);
     }
 
     private void BuildPacks()
