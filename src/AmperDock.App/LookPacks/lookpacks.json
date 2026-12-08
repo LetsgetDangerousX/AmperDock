@@ -87,6 +87,30 @@
       "hand": "cursors/candy/hand.cur",
       "preview_arrow": "previews/cursor-candy-arrow.png",
       "preview_hand": "previews/cursor-candy-hand.png"
+    },
+    {
+      "id": "candycane",
+      "name": "Candy cane",
+      "arrow": "cursors/candycane/arrow.cur",
+      "hand": "cursors/candycane/hand.cur",
+      "preview_arrow": "previews/cursor-candycane-arrow.png",
+      "preview_hand": "previews/cursor-candycane-hand.png"
+    },
+    {
+      "id": "santa-hat",
+      "name": "Santa hat",
+      "arrow": "cursors/santa-hat/arrow.cur",
+      "hand": "cursors/santa-hat/hand.cur",
+      "preview_arrow": "previews/cursor-santa-hat-arrow.png",
+      "preview_hand": "previews/cursor-santa-hat-hand.png"
+    },
+    {
+      "id": "ice",
+      "name": "Ice crystal",
+      "arrow": "cursors/ice/arrow.cur",
+      "hand": "cursors/ice/hand.cur",
+      "preview_arrow": "previews/cursor-ice-arrow.png",
+      "preview_hand": "previews/cursor-ice-hand.png"
     }
   ],
   "folder_icons": [
@@ -215,6 +239,12 @@
       "name": "3D night sky",
       "icon": "folders/3d-night.ico",
       "preview": "previews/folder-3d-night.png"
+    },
+    {
+      "id": "gift",
+      "name": "Christmas present",
+      "icon": "folders/gift.ico",
+      "preview": "previews/folder-gift.png"
     }
   ],
   "trails": [
@@ -497,6 +527,65 @@
       ]
     },
     {
+      "id": "ice-sparkle",
+      "name": "Ice and sparkles",
+      "tag": "Christmas",
+      "sprites": [
+        "trails/ice-sparkle_0.png",
+        "trails/ice-sparkle_1.png"
+      ],
+      "preview": "previews/trail-ice-sparkle.png",
+      "spacing": 16,
+      "jitter": 5,
+      "life": 1.4,
+      "size": [
+        12,
+        20
+      ],
+      "vx": [
+        -12,
+        12
+      ],
+      "vy": [
+        18,
+        36
+      ],
+      "spin": [
+        -0.9,
+        0.9
+      ]
+    },
+    {
+      "id": "peppermint-holly",
+      "name": "Peppermint and holly",
+      "tag": "Christmas",
+      "sprites": [
+        "trails/peppermint-holly_0.png",
+        "trails/peppermint-holly_1.png"
+      ],
+      "preview": "previews/trail-peppermint-holly.png",
+      "spacing": 20,
+      "life": 1.3,
+      "size": [
+        13,
+        20
+      ],
+      "vx": [
+        -24,
+        24
+      ],
+      "vy": [
+        -12,
+        -12
+      ],
+      "spin": [
+        -2.4,
+        2.4
+      ],
+      "gravity": 108,
+      "pop": true
+    },
+    {
       "id": "bubbles",
       "name": "Bubbles",
       "tag": "3D",
@@ -671,7 +760,7 @@
       "id": "cozy-leaves",
       "name": "Cozy Leaves",
       "mood": "Autumn",
-      "blurb": "Falling maple leaves and two cats on the garden fence.",
+      "blurb": "Falling maple leaves and Mochi on the garden fence.",
       "dock_theme": "autumn-leaf",
       "cursor_set": "acorn",
       "trail": "leaves",
@@ -683,7 +772,7 @@
       "id": "boo-patch",
       "name": "Boo Patch",
       "mood": "Halloween",
-      "blurb": "A sweet ghost with a lantern and a pumpkin with cat ears.",
+      "blurb": "A sweet ghost with a lantern and a smiling pumpkin.",
       "dock_theme": "boo",
       "cursor_set": "ghost",
       "trail": "ghosts",
@@ -750,6 +839,18 @@
       "folder_icon": "candy",
       "wallpaper": "wallpapers/sweet-shop.png",
       "preview": "previews/pack-sweet-shop.png"
+    },
+    {
+      "id": "mochis-christmas",
+      "name": "Mochi's Christmas",
+      "mood": "Christmas",
+      "blurb": "A snowy candy village with gingerbread houses, and Mochi and Bella in their Santa hats.",
+      "dock_theme": "mochis-christmas",
+      "cursor_set": "candycane",
+      "trail": "ice-sparkle",
+      "folder_icon": "gift",
+      "wallpaper": "wallpapers/mochis-christmas.png",
+      "preview": "previews/pack-mochis-christmas.png"
     }
   ],
   "icon_library": [
@@ -906,6 +1007,69 @@
       "style": "Planet Pals",
       "icon": "icons/pal-nap-moon.ico",
       "preview": "previews/icon-pal-nap-moon.png"
+    },
+    {
+      "id": "xmas-santa-mochi",
+      "name": "Santa Mochi",
+      "style": "Christmas",
+      "icon": "icons/xmas-santa-mochi.ico",
+      "preview": "previews/icon-xmas-santa-mochi.png"
+    },
+    {
+      "id": "xmas-santa-bella",
+      "name": "Santa Bella",
+      "style": "Christmas",
+      "icon": "icons/xmas-santa-bella.ico",
+      "preview": "previews/icon-xmas-santa-bella.png"
+    },
+    {
+      "id": "xmas-candy-cane",
+      "name": "Candy cane",
+      "style": "Christmas",
+      "icon": "icons/xmas-candy-cane.ico",
+      "preview": "previews/icon-xmas-candy-cane.png"
+    },
+    {
+      "id": "xmas-peppermint",
+      "name": "Peppermint",
+      "style": "Christmas",
+      "icon": "icons/xmas-peppermint.ico",
+      "preview": "previews/icon-xmas-peppermint.png"
+    },
+    {
+      "id": "xmas-gingerbread",
+      "name": "Gingerbread cookie",
+      "style": "Christmas",
+      "icon": "icons/xmas-gingerbread.ico",
+      "preview": "previews/icon-xmas-gingerbread.png"
+    },
+    {
+      "id": "xmas-gift-red",
+      "name": "Red present",
+      "style": "Christmas",
+      "icon": "icons/xmas-gift-red.ico",
+      "preview": "previews/icon-xmas-gift-red.png"
+    },
+    {
+      "id": "xmas-gift-mint",
+      "name": "Mint present",
+      "style": "Christmas",
+      "icon": "icons/xmas-gift-mint.ico",
+      "preview": "previews/icon-xmas-gift-mint.png"
+    },
+    {
+      "id": "xmas-ornament",
+      "name": "Ornament",
+      "style": "Christmas",
+      "icon": "icons/xmas-ornament.ico",
+      "preview": "previews/icon-xmas-ornament.png"
+    },
+    {
+      "id": "xmas-stocking",
+      "name": "Stocking",
+      "style": "Christmas",
+      "icon": "icons/xmas-stocking.ico",
+      "preview": "previews/icon-xmas-stocking.png"
     },
     {
       "id": "candy-swirl",
@@ -1149,11 +1313,6 @@
       "wallpaper": "wallpapers/slideshow/twilight-cats.png"
     },
     {
-      "id": "fox-meadow",
-      "name": "Fox Meadow",
-      "wallpaper": "wallpapers/slideshow/fox-meadow.png"
-    },
-    {
       "id": "tea-time",
       "name": "Tea Time",
       "wallpaper": "wallpapers/slideshow/tea-time.png"
@@ -1247,6 +1406,21 @@
       "id": "trick-treat",
       "name": "Trick or Treat",
       "wallpaper": "wallpapers/slideshow/trick-treat.png"
+    },
+    {
+      "id": "christmas-tree-room",
+      "name": "Christmas Tree Room",
+      "wallpaper": "wallpapers/slideshow/christmas-tree-room.png"
+    },
+    {
+      "id": "christmas-sweets",
+      "name": "Christmas Sweets",
+      "wallpaper": "wallpapers/slideshow/christmas-sweets.png"
+    },
+    {
+      "id": "christmas-fireside",
+      "name": "Christmas Fireside",
+      "wallpaper": "wallpapers/slideshow/christmas-fireside.png"
     }
   ]
 }

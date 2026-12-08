@@ -75,6 +75,13 @@ public partial class HomeWindow : Window
         Activate();
     }
 
+    /// <summary>Holiday page: open Looks with the Christmas pack picked, ready to apply.</summary>
+    private void OnOpenChristmasPack(object sender, RoutedEventArgs e)
+    {
+        ShowTab(Tab.Looks);
+        _looksPage?.SelectPack("mochis-christmas");
+    }
+
     /// <summary>A dock was added or removed somewhere else (its own menu).</summary>
     public void DocksChanged()
     {
@@ -127,6 +134,9 @@ public partial class HomeWindow : Window
                 PageLooks.Content ??= _looksPage = new LookPacksPage(_ctx.Looks, _ctx.DockLooks);
                 break;
             case Tab.Widgets: BuildWidgetList(); break;
+            case Tab.Holiday:
+                ChristmasPreview.Source ??= LookCatalog.Image("previews/pack-mochis-christmas.png");
+                break;
             case Tab.About: AutostartBox.IsChecked = Autostart.IsOn; break;
             default: SyncDockTabs(); break;
         }

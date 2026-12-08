@@ -258,14 +258,16 @@
               </LinearGradientBrush>
             </Border.Background>
             <DockPanel>
-              <Image DockPanel.Dock="Right" Source="/Assets/Mochi/play-sit.png" Width="150" Margin="16,0,0,0" VerticalAlignment="Center" RenderOptions.BitmapScalingMode="HighQuality"/>
+              <Image x:Name="ChristmasPreview" DockPanel.Dock="Right" Width="320" Margin="16,0,0,0" VerticalAlignment="Center" RenderOptions.BitmapScalingMode="HighQuality"/>
               <StackPanel>
                 <TextBlock FontSize="13" FontWeight="Black" Foreground="#F5C46A" Text="MOCHI'S CHRISTMAS"/>
-                <TextBlock FontSize="44" FontWeight="Black" Foreground="#FFF7EA" Margin="0,2,0,6" Text="Coming soon">
+                <TextBlock FontSize="44" FontWeight="Black" Foreground="#FFF7EA" Margin="0,2,0,6" Text="Here now">
                   <TextBlock.Effect><DropShadowEffect Color="#B8283F" ShadowDepth="2" Direction="270" BlurRadius="0" Opacity="1"/></TextBlock.Effect>
                 </TextBlock>
                 <TextBlock FontSize="14" Foreground="#E9F3EE" TextWrapping="Wrap"
-                           Text="Santa Mochi, gift-box Mochi, an ornament, a gingerbread cookie, a candy cane and a snow cat, with a dock theme, cursors, a snowy trail and folder icons to match."/>
+                           Text="Mochi and Bella in a snowy candy village, a glossy red dock in a gold frame with Santa Mochi on the snow, 3D candy cane cursors, an ice and sparkle trail and a present folder icon. Bella's green dock, two more Christmas docks, three cursor sets, nine 3D Christmas icons and four extra Christmas wallpapers are in there too."/>
+                <Button Style="{StaticResource Btn.Primary}" HorizontalAlignment="Left" Margin="0,14,0,0"
+                        Content="Get Mochi's Christmas" Click="OnOpenChristmasPack"/>
               </StackPanel>
             </DockPanel>
           </Border>
